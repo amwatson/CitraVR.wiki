@@ -6,7 +6,8 @@
 4. In "Build > Select Build Variant", select release or relWithDebInfo as the "Active build variant".
 5. Click `Build > Make Project` to build the project. Click `Run > Run 'app'` (or the green 'play' button in the top-right corner of the screen) to build and automatically run on your connected Quest (see "Running on Quest")
 
-Note: If Android Studio complains that it cannot find `local.properties`, create a file, `[CitraVR project root]/src/android/local.properties` with the following:
+## Troubleshooting
+If Android Studio complains that it cannot find `local.properties`, create a file, `[CitraVR project root]/src/android/local.properties` with the following:
 ```
 sdk.dir=[path to Android SDK]
 ``` 
