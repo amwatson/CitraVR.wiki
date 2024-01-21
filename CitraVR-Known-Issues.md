@@ -25,8 +25,14 @@
 
   - Solution: Relaunch CitraVR as a workaround.
 
-****
 
+## Game Install <a id="game-install"></a>
+
+- CitraVR APK Won't Install "Package Conflict" 
+
+    - Uninstall Citra.apk and then re-install CitraVR.apk
+
+****
 
 ## Operational Limitations<a id="operational-limitations"></a>
 
