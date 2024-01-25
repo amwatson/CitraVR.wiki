@@ -5,4 +5,5 @@
 ### When launching CitraVR, it is impossible to get past the File Browser ("OK" button is unresponsive)
 **Solution:** exit CitraVR. In the Quest Settings menu, search for "app permissions". enable the microphone permission on CitraVR and try launching again.
 
-
+### Top and Bottom screens are not in the center of my vision 
+Hold down the "Meta" key on the right controller to recenter.
