@@ -7,3 +7,6 @@
 
 ### Top and Bottom screens are not in the center of my vision 
 Hold down the "Meta" key on the right controller to recenter.
+
+### I can rebind my gamepad in the settings menu, but the bindings don't work
+On the device, delete `[path to userdata folder]/Configs/config.ini` and restart CitraVR
