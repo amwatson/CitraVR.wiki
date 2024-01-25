@@ -1,5 +1,5 @@
 ## Using Android Studio
-0. `git clone --recursive git@github.com:amwatson/CitraVR.git`
+0. `git clone --recursive https://github.com/amwatson/CitraVR.git`
 1. Download and install [Android Studio](https://developer.android.com/studio)
 2. In Android Studio, select "Open"
 3. Navigate to `[CitraVR project root]/src/android` and click "Ok"
