@@ -1,4 +1,4 @@
-## Tutorial
+# Tutorial
 
 For mario kart fans, Mario Kart 7 in 3d on a VR headset is the crowning gem of CitraVR. Doubly so with CTGP-7.
 
