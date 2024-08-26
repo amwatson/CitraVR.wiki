@@ -9,7 +9,7 @@ Below is how to get it working, albeit with an older version of ctgp (< v1.5, wh
 * Mario Kart 7 Game (.cia/.3ds/.cci/.cxi)
 * Mario Kart 7 v1.2 update (.cia/.3ds/.cci/.cxi)
 * Ability to extract the game and update files (lime3ds/citra, 3dstool, etc.)
-* Version of CTGP-7 < v1.5 **with the citra specific loader app and 3gx plugin!!! The ones that typically come with available archived citravr versions require a 3ds and will crash citra/citraVR**.  The only version of this I have found is 1.4.9, and requires you to download both [v1.3.14](https://archive.org/download/20230101_20230101_1148/OLD/CTGP-7.7z) and the [v1.4.9 Update](https://archive.org/download/20230101_20230101_1148/CTGP-7updates-1.4.9.zip)
+* Version of CTGP-7 < v1.5 **with the citra specific loader app and 3gx plugin!!! The ones that typically come with available archived citravr versions require a 3ds and will crash citra/citraVR**.  The only version of this I have found readily available is 1.4.9, and requires you to download both [v1.3.14](https://archive.org/download/20230101_20230101_1148/OLD/CTGP-7.7z) and the [v1.4.9 Update](https://archive.org/download/20230101_20230101_1148/CTGP-7updates-1.4.9.zip)
 * Sideloading/adb (obviously)
 
 ## Steps
