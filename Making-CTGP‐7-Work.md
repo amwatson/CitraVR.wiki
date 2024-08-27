@@ -19,7 +19,7 @@ Below is how to get it working, albeit with an older version of ctgp (< v1.5, wh
 3. Extract the CTGP-7 folder from the base v1.3.14 7z file to a temporary location.  Then copy/extract the files from the v1.4.9 update archive in the "CTGP-7updates-1.4.9/updates/data/" path into that same CTGP-7 folder at the temporary location - overwriting the existing files with the updated ones.  Then copy/extract the files from the update archive path "CTGP-7updates-1.4.9/updates/dataCitra/" to that same CTGP-7 folder at the temporary location, again overwriting the files (which copies the citra specific/compatible loader app, 3gx plugin, and ghosts.bin).
 4. Sideload/adb/copy the tooInstall.3dsx file from the cia folder in the CTGP-7 folder at the temporary location from the previous step to the location where you keep citraVR games on the headset. You may want to rename it from "toolInstall.3dsx" to something more accurate - like "ctgp-7 v1.4.9 loader.3dsx".
 5. Sideload/adb/copy the entire CTGP-7 folder from the temporary location to the sdmc folder in the citraVR install folder on the headset.
-7. Load citra, go into settings and make sure that the 3gx plugins setting is enabled.
+7. ~~Load citraVR, go into Settings -> System -> 3ds Plugin Loader and make sure that the 3gx plugin loader setting is enabled.~~  This is not strictly necessary because the default setting below it allows homebrew to override that setting and load the 3gx plugin anyway.
 6. Run citraVR and load the tooInstall.3dsx (or whatever you named it to) to load ctgp-7 and enjoy!
 
 ## Notes/Known Issues
