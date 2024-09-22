@@ -4,7 +4,7 @@ For mario kart fans, Mario Kart 7 in 3d on a VR headset is the crowning gem of C
 
 Below is how to get it working, albeit with an older version of ctgp (< v1.5, which requires code changes and recompiling of CitraVR)
 
-**Please take note that this process is, so far, only working with an older and completely unsupported version of ctgp-7.  Do not under any circumstances bother the developer of CTGP-7 about it if you encounter issues.  If you want to report an issue, either do so in this repo and/or mention the issue to me directly on the citravr discord that is mentioned on the main readme of this repo.**
+**Please take note that this process is, so far, only working with an older, possibly buggy, and completely unsupported version of ctgp-7.  Do not under any circumstances bother the developer of CTGP-7 about it if you encounter issues.  If you want to report an issue, either do so in this repo and/or mention the issue to me directly on the citravr discord that is mentioned on the main readme of this repo.**
 
 ## Prerequisites
 
