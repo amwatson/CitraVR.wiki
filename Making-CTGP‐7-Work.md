@@ -22,8 +22,8 @@ Below is how to get it working, albeit with an older version of ctgp (< v1.5, wh
 4. Sideload/adb/copy the tooInstall.3dsx file from the cia folder in the CTGP-7 folder at the temporary location from the previous step to the location where you keep citraVR games on the headset. You may want to rename it from "toolInstall.3dsx" to something more accurate - like "ctgp-7 v1.4.9 loader.3dsx".
 5. Sideload/adb/copy the entire CTGP-7 folder from the temporary location to the sdmc folder in the citraVR install folder on the headset.
 6. ~~Load citraVR, go into Settings -> System -> 3gx Plugin Loader and make sure that the 3gx plugin loader setting is enabled.~~  This is not strictly necessary because the default setting below it allows homebrew to override that setting and load the 3gx plugin anyway.
-7. Make sure you have aes_keys.txt in your citra sysdata folder. Without it, it will crash when you try to load ctgp from the launcher.
-8. Run citraVR and load the tooInstall.3dsx (or whatever you named it to) to load ctgp-7 and enjoy!
+7. Make sure you have aes_keys.txt in your CitraVR sysdata folder. Without it, it will crash when you try to load ctgp from the launcher.
+8. Run CitraVR and load the tooInstall.3dsx (or whatever you named it to) to load ctgp-7 and enjoy!
 
 ## Notes/Known Issues
 1. There is a significant (maybe 5-10 seconds) delay and accompanying blackscreen when loading the v1.4.9 "toolInstall" ctgp-7 launcher app. Be patient!
